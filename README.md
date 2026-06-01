@@ -1,26 +1,26 @@
 # Kristijan Karanfiloski
 
-Full-stack web developer based in **Skopje, North Macedonia**. I build web and mobile applications with **React**, **TypeScript**, and **Next.js** — from marketplace platforms to performance-focused frontends.
+Self-taught **full-stack web developer** based in Skopje, North Macedonia. Working in software since 2023 — I build and maintain production websites and internal tools: **React / Next.js** front ends, **Node.js** APIs, custom **WordPress** themes, and workflow automation.
 
 ---
 
 ### Tech I work with
 
-`TypeScript` · `JavaScript` · `React` · `Next.js` · `React Native (Expo)` · `Node.js` · `Angular` · `PostgreSQL` · `Tailwind CSS`
+`TypeScript` · `JavaScript` · `PHP` · `React` · `React Native` · `Next.js` · `Redux` · `Node.js` · `Express` · `MongoDB` · `WordPress` · `SCSS` · `Vite` · `n8n` · `Cloudflare` · `REST APIs`
 
-### Focus areas
+### What I'm working on
 
-- **Marketplace & SaaS web apps** — Next.js (App Router), Supabase / PostgreSQL, server-side rendering and caching
-- **Web performance** — Core Web Vitals, rendering strategy, caching architecture
-- **Cross-platform mobile** — React Native with Expo / EAS
+- **Case Engine** — Full-stack developer at an agency building and maintaining 10+ law-firm WordPress sites. Custom themes with Vite + SCSS, REST API dashboards, CI/CD multi-site deploys, technical SEO, and data/workflow automation with n8n and Apify.
+- **AI Law Grader** — Front end for an AI legal-document grading product (React + TypeScript). [Live](https://ai-law-grader-frontend.vercel.app) · [Code](https://github.com/AILawGrader/ai-law-grader-frontend)
 
 ### Selected projects
 
 | Project | Stack | |
 | --- | --- | --- |
-| **GameHub** | React · TypeScript · Chakra UI · React Query | [Live](https://game-discovery-app-alpha.vercel.app) · [Code](https://github.com/Kristijan-Karanfiloski/game-hub) |
-| **Tractiv** | React · React Query · Zustand · React Hook Form | [Live](https://tractive-weld.vercel.app) · [Code](https://github.com/Kristijan-Karanfiloski/tractive) |
-| **Next11** | React Native · Expo / EAS | [Code](https://github.com/Kristijan-Karanfiloski/previous11-v) |
+| **Premium Ibiza** — luxury villas / yachts / events site | Next.js · React · SCSS · REST APIs | [Live](https://premiumibizavip.com) |
+| **Better Coaching** — sessions & player-performance tracker | React · Redux · TypeScript · SCSS | _private_ |
+| **MarketBox** — marketplace web app (personal) | Next.js · React · TypeScript | [Live](https://marketbox.mk) |
+| **GameHub** — game discovery SPA | React · TypeScript · Chakra UI · React Query | [Live](https://game-discovery-app-alpha.vercel.app) · [Code](https://github.com/Kristijan-Karanfiloski/game-hub) |
 
 ### Connect
 
